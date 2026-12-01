@@ -323,55 +323,64 @@ function App() {
       <section id="projects" className="placeholder-section">
   <span className="section-label">04 / MY WORK</span>
   <h2>Projects I've worked on.</h2>
-  <p>A selection of my development work and technical experience.</p>
+  <p>A selection of my frontend development projects.</p>
 
   <div className="projects-grid">
     <div className="project-card">
       <div className="project-number">01</div>
-      <h3>Business Management Modules</h3>
-      <p>
-        Developed CRUD-based modules with hierarchical data structures
-        to manage and organize business information.
-      </p>
-      <div className="project-tech">
-        <span>PHP</span>
-        <span>SQL</span>
-        <span>JavaScript</span>
+      <h3>DisneyPlus Clone</h3>
+      <p>A Disney+ inspired streaming platform interface built using React and JavaScript.</p>
+      <div className="project-tech"><span>React.js</span><span>JavaScript</span><span>Tailwind CSS</span></div>
+      <div className="project-links">
+        <a className="live-demo-link" href="https://disney-plus-clone-plum-gamma.vercel.app/" target="_blank" rel="noreferrer">
+          Live Demo ↗
+        </a>
+        <a href="https://github.com/Yadavji04/DisneyPlus-Clone" target="_blank" rel="noreferrer">View on GitHub ↗</a>
       </div>
     </div>
 
     <div className="project-card">
       <div className="project-number">02</div>
-      <h3>API Integration</h3>
-      <p>
-        Worked on BNS-POS aggregator API integration using JSON
-        data exchange and webhooks for synchronization.
-      </p>
-      <div className="project-tech">
-        <span>REST API</span>
-        <span>JSON</span>
-        <span>Webhooks</span>
+      <h3>Travel Agency Website</h3>
+      <p>A user-friendly travel agency website with responsive layouts and interactive elements.</p>
+      <div className="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      <div className="project-links">
+        <a className="live-demo-link" href="https://yadavji04.github.io/TravelAgency/" target="_blank" rel="noreferrer">
+          Live Demo ↗
+        </a>
+        <a href="https://github.com/Yadavji04/TravelAgency" target="_blank" rel="noreferrer">View on GitHub ↗</a>
       </div>
     </div>
 
     <div className="project-card">
       <div className="project-number">03</div>
-      <h3>Website Migration</h3>
-      <p>
-        Contributed to website migration projects with AWS
-        integration and JavaScript issue resolution.
-      </p>
-      <div className="project-tech">
-        <span>AWS</span>
-        <span>JavaScript</span>
-        <span>Web Development</span>
+      <h3>Dribbble Website Clone</h3>
+      <p>A responsive Dribbble-inspired website showcasing modern frontend design and interactive features.</p>
+      <div className="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      <div className="project-links">
+        <a className="live-demo-link" href="https://yadavji04.github.io/Dribble/" target="_blank" rel="noreferrer">
+          Live Demo ↗
+        </a>
+        <a href="https://github.com/Yadavji04/Dribble" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+      </div>
+    </div>
+
+    <div className="project-card">
+      <div className="project-number">04</div>
+      <h3>Tesla Clone</h3>
+      <p>A Tesla-inspired website featuring modern UI and interactive components.</p>
+      <div className="project-tech"><span>React.js</span><span>JavaScript</span></div>
+      <div className="project-links">
+        <a className="live-demo-link" href="https://tesla-clone-wine-two.vercel.app/" target="_blank" rel="noreferrer">
+          Live Demo ↗
+        </a>
+        <a href="https://github.com/Yadavji04/Tesla-Clone" target="_blank" rel="noreferrer">View on GitHub ↗</a>
       </div>
     </div>
   </div>
 </section>
 
-      
-<section id="contact" className="placeholder-section contact-section">
+      <section id="contact" className="placeholder-section contact-section">
   <span className="section-label">05 / CONTACT</span>
   <h2>Let's build something together.</h2>
   <p>
