@@ -353,7 +353,7 @@ function App() {
   </p>
 
   <div className="contact-cards">
-    <a href="mailto:YOUR_EMAIL@gmail.com" className="contact-card">
+    <a href="mailto:yrahul0418@gmail.com" className="contact-card">
       <Mail size={24} />
       <div>
         <h3>Email Me</h3>
