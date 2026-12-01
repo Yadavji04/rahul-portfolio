@@ -363,7 +363,7 @@ function App() {
     </a>
 
     <a
-      href="https://wa.me/91YOUR_NUMBER"
+      href="https://wa.me/918962159691"
       target="_blank"
       rel="noreferrer"
       className="contact-card"
