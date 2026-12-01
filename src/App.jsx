@@ -134,7 +134,16 @@ function App() {
               rel="noreferrer"
               aria-label="GitBranch"
             >
-              <GitBranch size={20} />
+              <svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="currentColor"
+  aria-hidden="true"
+>
+  <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.7 2.62 1.21 3.26.93.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.23-5.1 5.51.4.35.76 1.03.76 2.08V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9z" />
+</svg>
             </a>
             <a
   href="https://www.linkedin.com/in/rahul-yadav-1b5095202/"
@@ -142,7 +151,19 @@ function App() {
   rel="noreferrer"
   aria-label="LinkedIn"
 >
-  <span style={{ fontWeight: 'bold', fontSize: '18px' }}>in</span>
+  <svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  aria-hidden="true"
+>
+  <rect width="24" height="24" rx="4" fill="#0A66C2" />
+  <path
+    fill="#FFFFFF"
+    d="M7 9h3v10H7V9zm1.5-4a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5zM12 9h2.9v1.4h.04c.4-.76 1.38-1.55 2.84-1.55 3.04 0 3.6 2 3.6 4.6V19h-3v-4.9c0-1.17-.02-2.68-1.64-2.68-1.64 0-1.89 1.28-1.89 2.59V19H12V9z"
+  />
+</svg>
 </a>
           </motion.div>
         </div>
