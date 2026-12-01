@@ -4,6 +4,7 @@ import {
   ArrowRight,
   GitBranch,
   Mail,
+  // Linkedin,
   Menu,
   Download,
   Code2,
@@ -135,9 +136,14 @@ function App() {
             >
               <GitBranch size={20} />
             </a>
-            <a href="#contact" aria-label="LinkedIn">
-             <Mail size={20} />
-            </a>
+            <a
+  href="https://www.linkedin.com/in/rahul-yadav-1b5095202/"
+  target="_blank"
+  rel="noreferrer"
+  aria-label="LinkedIn"
+>
+  <span style={{ fontWeight: 'bold', fontSize: '18px' }}>in</span>
+</a>
           </motion.div>
         </div>
 
